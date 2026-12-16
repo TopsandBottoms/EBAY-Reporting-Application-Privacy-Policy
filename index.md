@@ -84,8 +84,8 @@ Any updated version will be published on this page with a revised effective date
 For questions, concerns or requests regarding this Privacy Policy or the handling of information obtained through eBay APIs, please contact:
 
 **Application:** Internal eBay Reporting Application  
-**Organization:** [Your Company / Organization Name]  
-**Contact Email:** [Your Business Contact Email]
+**Organization:** TOPSANDBOTTOMS 
+**Contact Email:** ecom@topsandbottomsusa.com
 
 ---
 
